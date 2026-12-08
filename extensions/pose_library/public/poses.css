@@ -1,0 +1,44 @@
+.pl,.pl-dialog{color-scheme:light;--ink:#233e43;--muted:#4f6568;--paper:#fcfdfa;--line:#cddad6;--accent:#24535c;color:var(--ink)}
+.pl{background:var(--paper);border:1px solid var(--line);border-radius:12px;overflow:hidden;container-type:inline-size}
+.pl [hidden],.pl-dialog [hidden]{display:none!important}
+.pl-head,.pl-tools,.pl-results,.pl-grid,.pl-pager,.pl-source{padding-inline:clamp(12px,3%,32px)}
+.pl-head{position:relative;display:flex;align-items:center;justify-content:space-between;gap:16px;padding-block:21px;background:#edf3ef;border-bottom:1px solid var(--line)}
+.pl-head h2,.pl-dialog .dialog-head h2{margin:4px 0;color:var(--ink);font:700 clamp(24px,3vw,36px)/1.25 Georgia,'Songti SC',SimSun,serif;letter-spacing:.07em}
+.pl-head p,.pl-source p,.pl-empty p,.pl-help{margin:6px 0 0;font-size:13px;color:var(--muted);line-height:1.6}
+.pl-kicker,.pl-card-meta,.pl-pager>span{font:650 11px/1.5 ui-monospace,Consolas,'Microsoft YaHei',monospace;letter-spacing:.08em}
+.pl-edition{flex:none;display:grid;gap:2px;border-left:1px solid var(--line);padding-left:18px;color:var(--muted);font-size:12px}
+.pl-edition strong{font:500 32px/1 Georgia,serif;color:var(--ink)}
+.pl-tools{display:grid;gap:9px;padding-block:14px;border-bottom:1px solid var(--line)}
+.pl-query,.pl-systems,.pl-filter,.pl-actions,.pl-angles{display:flex;flex-wrap:wrap;align-items:center;gap:7px}
+.pl-query input,.pl select,.pl-detail textarea{min-width:0;color:var(--ink);background:white;border:1px solid #adbfbb;border-radius:6px;padding:7px 11px;font:inherit}
+.pl select{min-height:35px;width:auto;max-width:100%}.pl-query input{flex:1 0 148px;width:100%;height:40px}
+.pl button:not(.pl-card),.pl-dialog button,.pl-dialog .button{min-height:34px;color:var(--ink);background:#fbfdfa;border-color:#b9ccc7;border-radius:6px;padding:5px 11px;font-size:13px}
+.pl button[aria-pressed=true],.pl-dialog button[aria-pressed=true],.pl-dialog .pl-primary:not(:disabled){color:white;background:var(--accent);border-color:var(--accent)}
+.pl-results{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:4px 12px;padding-block:12px 9px;color:var(--muted);font-size:13px}
+.pl-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:11px;padding-bottom:12px}
+.pl .pl-card{display:flex;flex-direction:column;align-items:stretch;min-width:0;width:100%;overflow:hidden;padding:0;text-align:left;background:#fff;border:1px solid var(--line);border-radius:7px;color:var(--ink);line-height:1.4}
+.pl .pl-card:hover{border-color:#688c8e;background:#f7faf8}
+.pl-figure,.pl-preview{background:#ecf2ef;background-image:linear-gradient(#bad0c855 1px,transparent 1px),linear-gradient(90deg,#bad0c855 1px,transparent 1px);background-size:14px 14px}
+.pl-figure{display:block;padding:6px;border-bottom:1px solid var(--line)}
+.pl-card-meta{display:flex;justify-content:space-between;gap:5px;padding:0 2px 4px;color:var(--muted);font-size:10px}
+.pl-photo{position:relative;display:grid;place-items:center;aspect-ratio:3/4;overflow:hidden;background:#f1f3f0;color:var(--muted);font-size:12px}
+.pl-photo img{position:absolute;display:block;inset:0;width:100%;height:100%;object-fit:contain}
+.pl-caption{display:grid;align-content:start;flex:1;gap:3px;position:relative;padding:9px 10px;min-height:62px}
+.pl-caption strong{font:650 15px/1.4 Georgia,'Songti SC',SimSun,serif;overflow-wrap:anywhere}
+.pl-meta{color:var(--muted);font-size:12px;overflow-wrap:anywhere}.pl-caption .pl-meta{padding-right:16px}
+.pl-saved{position:absolute;bottom:8px;right:9px;color:#35666c}
+.pl-pager{display:flex;align-items:center;justify-content:center;gap:14px;margin:1px 0 12px;color:var(--muted)}
+.pl-empty{grid-column:1/-1;padding:22px;border:1px dashed var(--line);border-radius:6px;text-align:center;color:var(--ink)}
+.pl-source{padding-block:12px;border-top:1px solid var(--line);font-size:13px;color:var(--muted)}
+.pl-source summary{cursor:pointer;font-weight:650}.pl-source a{color:var(--accent);display:inline-block;margin-top:6px}
+.pl :focus-visible,.pl-dialog :focus-visible{outline:3px solid #427e84;outline-offset:2px}
+.pl-dialog{width:min(550px,calc(100% - 24px));max-height:calc(100dvh - 24px);overflow:auto;background:var(--paper)}
+.pl-dialog .dialog-head h2{font-size:22px;overflow-wrap:anywhere}.pl-dialog>footer:empty,.pl-message:empty{display:none}
+.pl-detail{display:grid;gap:9px}.pl-detail p{margin:0}.pl-preview{padding:7px;border:1px solid var(--line);border-radius:6px}
+.pl-preview .pl-photo{height:min(46dvh,440px);aspect-ratio:auto;background:#f4f5f1}
+.pl-field{display:grid;gap:5px;font-size:13px;font-weight:650}.pl-detail textarea{width:100%;resize:vertical;font-weight:400}
+.pl-message{color:var(--accent);font-size:13px}
+@container(max-width:810px){.pl-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@container(max-width:570px){.pl-head{padding-block:15px}.pl-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.pl-edition{padding-left:10px}.pl-edition strong{font-size:25px}.pl-caption{padding:7px;min-height:52px}}
+@container(max-width:340px){.pl-edition{display:none}.pl-query input{flex-basis:100%}.pl-head{gap:4px}}
+@media(pointer:coarse){.pl button:not(.pl-card),.pl-dialog button,.pl-dialog .button,.pl select{min-height:40px}}

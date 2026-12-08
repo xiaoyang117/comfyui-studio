@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Comfy Studio · 网页工作台</title>
+  <script src="/assets/theme-init.js"></script>
+  <link rel="stylesheet" href="/assets/styles.css">
+  <script type="module" src="/assets/app.js"></script>
+</head>
+<body class="workspace-shell">
+  <aside id="workspace-sidebar" class="sidebar" aria-label="工作台侧栏">
+    <div class="sidebar-head">
+    <a class="brand" href="#status"><span class="brand-mark" aria-hidden="true">C</span><span>Comfy Studio<small>网页工作台</small></span></a>
+    <button id="sidebar-close" type="button" class="sidebar-control quiet" aria-label="收起侧边栏" title="收起侧边栏" aria-controls="workspace-sidebar"><span class="panel-icon" aria-hidden="true"></span></button>
+    </div>
+    <nav id="nav" aria-label="工作台导航"></nav>
+    <div class="local"><span></span> <span id="workspace-mode">网页工作台</span></div>
+  </aside>
+  <div id="sidebar-shade" aria-hidden="true"></div>
+  <main id="workspace-main">
+    <header id="workbench-head" class="page-head"><div class="shell-heading"><button id="sidebar-open" type="button" class="sidebar-control quiet" aria-label="展开侧边栏" title="展开侧边栏" aria-controls="workspace-sidebar" aria-expanded="false"><span class="panel-icon" aria-hidden="true"></span></button><div><div class="eyebrow" id="section">STUDIO / WORKSPACE</div><h1 id="title">正在打开工作台</h1><p id="subtitle"></p></div></div><div class="head-actions"><span id="connection" class="badge">ComfyUI · 尚未检查</span><button id="theme-toggle" class="quiet theme-toggle" type="button" aria-label="切换到浅色主题" title="切换到浅色主题"><span id="theme-icon" aria-hidden="true">☼</span><span id="theme-label">浅色</span></button><button id="refresh" class="quiet">刷新模型</button></div></header>
+    <section id="page" aria-label="当前页面"></section>
+    <p id="notice" class="notice" role="status" hidden></p>
+  </main>
+</body>
+</html>

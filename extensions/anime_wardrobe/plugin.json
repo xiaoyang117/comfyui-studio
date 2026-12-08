@@ -1,0 +1,9 @@
+{
+  "key": "anime_wardrobe",
+  "kind": "extension",
+  "api_version": 2,
+  "version": "1.1.1",
+  "title": "二次元服装参考",
+  "description": "按季节、款式和中英文标签查找服装，逐套查看原图，将服装关键词或自选参考图写入模型草稿。",
+  "details": {"shortcuts": [{"label": "浏览服装目录", "page": "browse"}]}
+}

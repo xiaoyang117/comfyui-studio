@@ -1,0 +1,24 @@
+# Runtime data: encrypted credentials, user profiles, images, task logs
+data/
+
+# Local regression logs, screenshots, deploy scripts and binary backups
+checks/
+
+# Historical machine-specific migration notes; public documentation lives in docs/.
+开发交接.md
+
+# Build output
+build/
+_internal/
+*.exe
+*.lnk
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Local tunnel credentials and migration backups
+/tunnel/
+/backups/

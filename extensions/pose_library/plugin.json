@@ -1,0 +1,9 @@
+{
+  "key": "pose_library",
+  "kind": "extension",
+  "api_version": 2,
+  "version": "1.0.0",
+  "title": "姿势库",
+  "description": "按体系、动作分类与视角检索ギア的姿势参考，查看本地图、收藏姿势并把所选参考放入模型草稿。",
+  "details": {"shortcuts": [{"label": "浏览姿势索引", "page": "browse"}]}
+}

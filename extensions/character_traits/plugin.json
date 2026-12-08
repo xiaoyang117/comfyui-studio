@@ -1,0 +1,9 @@
+{
+  "key": "character_traits",
+  "kind": "extension",
+  "api_version": 2,
+  "version": "1.2.0",
+  "title": "角色特征查询",
+  "description": "只查随包离线角色库，选择仅角色特征或连同服装配饰一起写入模型草稿。",
+  "details": {"shortcuts": [{"label": "打开角色查询", "page": "browse"}]}
+}
